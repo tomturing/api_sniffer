@@ -1,0 +1,14 @@
+# Byte logs and browser outputs
+output/
+scratch/
+*.log
+*.webp
+*.png
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Local backup / copies
+actions2api_copy*.xlsx
